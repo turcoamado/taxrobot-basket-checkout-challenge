@@ -1,0 +1,186 @@
+/* --- General Reset --- */
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #FAFAFA; /* Grey 50 */
+    color: #212121; /* Grey 900 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+  
+  /* --- Centered Container --- */
+.basket-container {
+    background-color: #3E3570; 
+    border: 3px solid #D90368; 
+    border-radius: 12px;
+    padding: 2rem;
+    width: 450px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.25);
+
+    display: flex;
+    flex-direction: column;
+align-items: center;
+}
+
+.product-list-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    width: 100%; 
+    padding: 0;
+    gap: 1rem; 
+}
+
+/* --- Product Card / Basket Item --- */
+.product-card,
+.basket-item {
+    background-color: #5E4B8B; 
+    border-radius: 8px;
+    width: 90%; 
+    max-width: 400px; 
+    margin: 0 auto; 
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    color: #FAFAFA;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    transition: box-shadow 0.2s ease;
+}
+
+.product-card:hover,
+.basket-item:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25); 
+}
+
+/* --- Product Info --- */
+.product-name {
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.product-description {
+    font-size: 0.9rem;
+    color: #DCD6F7; 
+}
+
+.product-price {
+    font-weight: 500;
+    color: #F2A65A; 
+    margin-bottom: 0.5rem;
+}
+
+/* --- Buttons --- */
+button {
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+/* Add button */
+.add-button {
+    background-color: #D90368; 
+    color: white;
+}
+
+.add-button:hover {
+    background-color: #A10250; 
+}
+
+/* Remove button */
+.remove-button {
+    background-color: #F2709C; 
+    color: white;
+}
+
+.remove-button:hover {
+    background-color: #D90368; 
+}
+
+/* --- Basket Total / Inputs --- */
+.basket-total {
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    color: #F2A65A;
+}
+
+.credit-card-input {
+    margin-top: 1rem;
+    padding: 0.5rem;
+    border-radius: 4px;
+    border: 1px solid #BDBDBD;
+    width: 200px;
+}
+
+/* --- Header --- */
+.header {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    color: #FAFAFA;
+}
+
+/* --- Credit Card Label --- */
+.credit-card-label {
+    font-weight: 600;
+    color: #FAFAFA;   
+    display: block;
+    margin-bottom: 0.5rem; 
+  }
+  
+  /* --- Credit Card Input --- */
+  .credit-card-input {
+    margin-top: 0; 
+    padding: 0.5rem;
+    border-radius: 4px;
+    border: 1px solid #BDBDBD;
+    width: 200px;
+    font-size: 1rem;
+  }
+  
+  .credit-card-container {
+    display: flex;
+    align-items: center; 
+    gap: 0.5rem; 
+    margin-bottom: 1.5rem; 
+    width: 100%;
+    position: relative; 
+  }
+  
+  /* --- Mensaje de error --- */
+  .credit-card-error {
+    color: #FF6B6B;
+    font-weight: 700;
+    font-size: 0.9rem;
+    position: absolute;
+    top: 100%; 
+    left: 0;
+    margin-top: 0.25rem;
+  }
+
+  .add-button:disabled {
+    background-color: #b0b0b0; 
+    cursor: not-allowed;
+    color: #ffffff;
+    opacity: 0.6;
+  }
+  
+  .remove-button:disabled {
+    background-color: #b0b0b0;
+    cursor: not-allowed;
+    color: #ffffff;
+    opacity: 0.6;
+  }
+  
+  
+  
